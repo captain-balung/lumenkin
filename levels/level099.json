@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "level099",
+  "number": 99,
+  "title": "Crown of the Passage: Updraft Minuet",
+  "chapter": {
+    "number": 10,
+    "title": "Crown of the Passage"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 99,
+    "score": 99,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-10",
+      "climb-float",
+      "climber",
+      "floater",
+      "fatal-fall"
+    ]
+  },
+  "authoring": {
+    "archetype": "climb-float",
+    "seed": 1885412276,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 4
+  },
+  "world": {
+    "width": 2400,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 32,
+    "releaseRate": {
+      "initial": 88,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 32,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 95,
+    "timeLimitSeconds": 400
+  },
+  "skills": {
+    "climber": 31,
+    "floater": 31,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2400,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "updraft-tower",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1008,
+          "y": 214,
+          "w": 150,
+          "h": 386
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "tower-crown",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1008,
+          "y": 194,
+          "w": 360,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2260,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Every rescued traveler must be prepared for both ascent and descent."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 31,
+      "floater": 31,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 62,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 20,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "climber-gate-1",
+            "kind": "skill",
+            "skill": "climber",
+            "count": 31
+          },
+          {
+            "stage": "floater-gate-1",
+            "kind": "skill",
+            "skill": "floater",
+            "count": 31
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

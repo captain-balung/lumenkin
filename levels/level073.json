@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "level073",
+  "number": 73,
+  "title": "The Manyfold Paths: Clockcourt Gauntlet",
+  "chapter": {
+    "number": 8,
+    "title": "The Manyfold Paths"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 73,
+    "score": 73,
+    "tier": "virtuoso",
+    "tags": [
+      "chapter-8",
+      "timed-gauntlet",
+      "crusher",
+      "flame",
+      "trap",
+      "timing",
+      "release-rate"
+    ]
+  },
+  "authoring": {
+    "archetype": "timed-gauntlet",
+    "seed": 700591140,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 4
+  },
+  "world": {
+    "width": 2368,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 28,
+    "releaseRate": {
+      "initial": 78,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 28,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 93,
+    "timeLimitSeconds": 376
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 1,
+    "blocker": 0,
+    "builder": 3,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2368,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "gauntlet-overpass-crusher",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 785,
+          "y": 552,
+          "w": 136,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "gauntlet-overpass-flame",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1259,
+          "y": 552,
+          "w": 120,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "gauntlet-overpass-trap",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1732,
+          "y": 552,
+          "w": 146,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "gauntlet-soft-gate",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1101,
+          "y": 430,
+          "w": 3,
+          "h": 170
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "gauntlet-steel-footing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1071,
+          "y": 600,
+          "w": 72,
+          "h": 120
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2228,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "gauntlet-crusher",
+      "type": "crusher",
+      "x": 757,
+      "y": 570,
+      "w": 86,
+      "h": 30,
+      "periodTicks": 270,
+      "activeTicks": 90,
+      "phaseTicks": 36
+    },
+    {
+      "id": "gauntlet-flame",
+      "type": "flame",
+      "x": 1231,
+      "y": 570,
+      "w": 70,
+      "h": 30,
+      "periodTicks": 210,
+      "activeTicks": 105,
+      "phaseTicks": 73
+    },
+    {
+      "id": "gauntlet-trap",
+      "type": "trap",
+      "x": 1704,
+      "y": 570,
+      "w": 96,
+      "h": 30,
+      "periodTicks": 180,
+      "activeTicks": 70,
+      "phaseTicks": 40
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read all three rhythms before committing the crowd to the gauntlet."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 1,
+      "blocker": 0,
+      "builder": 3,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 4,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 30,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "bomber-gate-1",
+            "kind": "skill",
+            "skill": "bomber",
+            "count": 1
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 3
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

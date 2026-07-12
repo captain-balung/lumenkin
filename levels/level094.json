@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "level094",
+  "number": 94,
+  "title": "Crown of the Passage: The Brass Heartbeat",
+  "chapter": {
+    "number": 10,
+    "title": "Crown of the Passage"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 94,
+    "score": 94,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-10",
+      "crusher-rhythm",
+      "builder",
+      "crusher",
+      "timing"
+    ]
+  },
+  "authoring": {
+    "archetype": "crusher-rhythm",
+    "seed": 2016162394,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 2
+  },
+  "world": {
+    "width": 2640,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 28,
+    "releaseRate": {
+      "initial": 80,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 28,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 95,
+    "timeLimitSeconds": 410
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 1,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2640,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "crusher-overpass",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1295,
+          "y": 552,
+          "w": 146,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "waiting-alcove",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1007,
+          "y": 500,
+          "w": 180,
+          "h": 28
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2500,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "heart-crusher",
+      "type": "crusher",
+      "x": 1267,
+      "y": 570,
+      "w": 96,
+      "h": 30,
+      "periodTicks": 300,
+      "activeTicks": 105,
+      "phaseTicks": 60
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read the crusher's beat or build a high stair across its striking line."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 1,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 20,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

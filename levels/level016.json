@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "level016",
+  "number": 16,
+  "title": "The Apprentice Routes: The Diagonal Vein",
+  "chapter": {
+    "number": 2,
+    "title": "The Apprentice Routes"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 16,
+    "score": 16,
+    "tier": "apprentice",
+    "tags": [
+      "chapter-2",
+      "mine-slope",
+      "miner",
+      "diagonal-route"
+    ]
+  },
+  "authoring": {
+    "archetype": "mine-slope",
+    "seed": 2316888258,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 2
+  },
+  "world": {
+    "width": 1712,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 16,
+    "releaseRate": {
+      "initial": 48,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 16,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 69,
+    "timeLimitSeconds": 284
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 3,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1712,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "mining-shelf",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 719,
+          "y": 350,
+          "w": 346,
+          "h": 250
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "shelf-steel-cap",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 719,
+          "y": 350,
+          "w": 346,
+          "h": 24
+        },
+        "collision": "steel",
+        "material": "moonroot-gilded-steel"
+      },
+      {
+        "id": "mining-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 703,
+          "y": 640,
+          "w": 1009,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "mining-entry-shaft",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 703,
+          "y": 620,
+          "w": 140,
+          "h": 80
+        },
+        "collision": "empty",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1572,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Mine diagonally through the marked shelf toward the lower path."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 1,
+      "digger": 0
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 30,
+    "expectedTimeSlackPercent": 60,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "miner-gate-1",
+            "kind": "skill",
+            "skill": "miner",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

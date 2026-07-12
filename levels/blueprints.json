@@ -1,0 +1,1880 @@
+{
+  "schemaVersion": 1,
+  "generatorVersion": "1.0.0",
+  "policy": "Topology is selected by the authored schedule; seeds affect art variants only.",
+  "skillOrder": [
+    "climber",
+    "floater",
+    "bomber",
+    "blocker",
+    "builder",
+    "basher",
+    "miner",
+    "digger"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "First Lanterns",
+      "archetypes": [
+        "direct-walk",
+        "safe-drop",
+        "climb-wall",
+        "float-descent",
+        "blocker-turn",
+        "bridge-gap",
+        "bash-wall",
+        "mine-slope",
+        "dig-shaft",
+        "bomb-vault"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "The Apprentice Routes",
+      "archetypes": [
+        "climb-wall",
+        "float-descent",
+        "blocker-turn",
+        "bridge-gap",
+        "bash-wall",
+        "mine-slope",
+        "dig-shaft",
+        "bomb-vault",
+        "climb-float",
+        "dig-build"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Galleries of Peril",
+      "archetypes": [
+        "water-crossing",
+        "spike-detour",
+        "flame-bypass",
+        "crusher-rhythm",
+        "steel-maze",
+        "twin-bridge",
+        "climb-float",
+        "dig-build",
+        "bomb-bash",
+        "contain-release"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Clockwork Economy",
+      "archetypes": [
+        "steel-maze",
+        "water-crossing",
+        "twin-bridge",
+        "dig-build",
+        "bomb-bash",
+        "contain-release",
+        "spike-detour",
+        "flame-bypass",
+        "crusher-rhythm",
+        "dual-entry-join"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Transforming Halls",
+      "archetypes": [
+        "twin-bridge",
+        "climb-float",
+        "dig-build",
+        "bomb-bash",
+        "contain-release",
+        "steel-maze",
+        "flame-bypass",
+        "crusher-rhythm",
+        "dual-entry-join",
+        "dual-exit-split"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "The Twin Processions",
+      "archetypes": [
+        "dual-entry-join",
+        "dual-exit-split",
+        "cross-routes",
+        "timed-gauntlet",
+        "contain-release",
+        "twin-bridge",
+        "climb-float",
+        "dig-build",
+        "bomb-bash",
+        "grand-procession"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Cadence of Hazards",
+      "archetypes": [
+        "crusher-rhythm",
+        "timed-gauntlet",
+        "dual-entry-join",
+        "cross-routes",
+        "dual-exit-split",
+        "steel-maze",
+        "flame-bypass",
+        "contain-release",
+        "twin-bridge",
+        "grand-procession"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "The Manyfold Paths",
+      "archetypes": [
+        "dual-entry-join",
+        "cross-routes",
+        "timed-gauntlet",
+        "dual-exit-split",
+        "grand-procession",
+        "contain-release",
+        "twin-bridge",
+        "steel-maze",
+        "flame-bypass",
+        "crusher-rhythm"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Gilded Precision",
+      "archetypes": [
+        "cross-routes",
+        "timed-gauntlet",
+        "dual-entry-join",
+        "dual-exit-split",
+        "grand-procession",
+        "steel-maze",
+        "contain-release",
+        "twin-bridge",
+        "flame-bypass",
+        "crusher-rhythm"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Crown of the Passage",
+      "archetypes": [
+        "contain-release",
+        "steel-maze",
+        "twin-bridge",
+        "crusher-rhythm",
+        "dual-entry-join",
+        "dual-exit-split",
+        "cross-routes",
+        "timed-gauntlet",
+        "climb-float",
+        "grand-procession"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": "level001",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "direct-walk",
+      "seed": 679192458,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level002",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "safe-drop",
+      "seed": 4123675877,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level003",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "climb-wall",
+      "seed": 330666327,
+      "requiredSkillUsage": {
+        "climber": 10,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level004",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "float-descent",
+      "seed": 513940911,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 6,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level005",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "blocker-turn",
+      "seed": 3572371895,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 1,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level006",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "bridge-gap",
+      "seed": 1685539528,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level007",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "bash-wall",
+      "seed": 2406466320,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level008",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "mine-slope",
+      "seed": 557233873,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 1,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level009",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "dig-shaft",
+      "seed": 2675488382,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level010",
+      "chapter": 1,
+      "theme": "moonroot-garden",
+      "archetype": "bomb-vault",
+      "seed": 637610752,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level011",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "climb-wall",
+      "seed": 803976612,
+      "requiredSkillUsage": {
+        "climber": 8,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level012",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "float-descent",
+      "seed": 4073441514,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 10,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level013",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "blocker-turn",
+      "seed": 2053645956,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 1,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level014",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "bridge-gap",
+      "seed": 1665179551,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level015",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "bash-wall",
+      "seed": 1376712133,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level016",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "mine-slope",
+      "seed": 2316888258,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 1,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level017",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "dig-shaft",
+      "seed": 1714104471,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level018",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "bomb-vault",
+      "seed": 3523640952,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level019",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "climb-float",
+      "seed": 2118505004,
+      "requiredSkillUsage": {
+        "climber": 12,
+        "floater": 12,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level020",
+      "chapter": 2,
+      "theme": "moonroot-garden",
+      "archetype": "dig-build",
+      "seed": 1172291929,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 2,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level021",
+      "chapter": 3,
+      "theme": "moonroot-garden",
+      "archetype": "water-crossing",
+      "seed": 3104574841,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level022",
+      "chapter": 3,
+      "theme": "moonroot-garden",
+      "archetype": "spike-detour",
+      "seed": 1618588818,
+      "requiredSkillUsage": {
+        "climber": 12,
+        "floater": 12,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level023",
+      "chapter": 3,
+      "theme": "moonroot-garden",
+      "archetype": "flame-bypass",
+      "seed": 1657866219,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level024",
+      "chapter": 3,
+      "theme": "moonroot-garden",
+      "archetype": "crusher-rhythm",
+      "seed": 3722698953,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level025",
+      "chapter": 3,
+      "theme": "moonroot-garden",
+      "archetype": "steel-maze",
+      "seed": 2484508520,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level026",
+      "chapter": 3,
+      "theme": "emberglass-foundry",
+      "archetype": "twin-bridge",
+      "seed": 2958059572,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level027",
+      "chapter": 3,
+      "theme": "emberglass-foundry",
+      "archetype": "climb-float",
+      "seed": 2077459127,
+      "requiredSkillUsage": {
+        "climber": 10,
+        "floater": 10,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level028",
+      "chapter": 3,
+      "theme": "emberglass-foundry",
+      "archetype": "dig-build",
+      "seed": 3024369009,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 2,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level029",
+      "chapter": 3,
+      "theme": "emberglass-foundry",
+      "archetype": "bomb-bash",
+      "seed": 3213634636,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level030",
+      "chapter": 3,
+      "theme": "emberglass-foundry",
+      "archetype": "contain-release",
+      "seed": 300128873,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level031",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "steel-maze",
+      "seed": 3095743741,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level032",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "water-crossing",
+      "seed": 2881620041,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level033",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "twin-bridge",
+      "seed": 3544104066,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level034",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "dig-build",
+      "seed": 3368628262,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 2,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level035",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "bomb-bash",
+      "seed": 3757721243,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level036",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "contain-release",
+      "seed": 3576436907,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level037",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "spike-detour",
+      "seed": 732886256,
+      "requiredSkillUsage": {
+        "climber": 12,
+        "floater": 12,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level038",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "flame-bypass",
+      "seed": 1369773219,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level039",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "crusher-rhythm",
+      "seed": 3956139447,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level040",
+      "chapter": 4,
+      "theme": "emberglass-foundry",
+      "archetype": "dual-entry-join",
+      "seed": 1212327650,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level041",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "twin-bridge",
+      "seed": 3382395965,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level042",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "climb-float",
+      "seed": 1968992364,
+      "requiredSkillUsage": {
+        "climber": 16,
+        "floater": 16,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level043",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "dig-build",
+      "seed": 1617459076,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 2,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level044",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "bomb-bash",
+      "seed": 2025477495,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level045",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "contain-release",
+      "seed": 1050179001,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level046",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "steel-maze",
+      "seed": 3823541519,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level047",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "flame-bypass",
+      "seed": 35031645,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level048",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "crusher-rhythm",
+      "seed": 4226503043,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level049",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "dual-entry-join",
+      "seed": 1378820091,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level050",
+      "chapter": 5,
+      "theme": "emberglass-foundry",
+      "archetype": "dual-exit-split",
+      "seed": 2229590591,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level051",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-entry-join",
+      "seed": 4272977320,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level052",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-exit-split",
+      "seed": 3748231421,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level053",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "cross-routes",
+      "seed": 3655462857,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level054",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "timed-gauntlet",
+      "seed": 2197492899,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level055",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "contain-release",
+      "seed": 3408495030,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level056",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "twin-bridge",
+      "seed": 3380495301,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level057",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "climb-float",
+      "seed": 1461440438,
+      "requiredSkillUsage": {
+        "climber": 16,
+        "floater": 16,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level058",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dig-build",
+      "seed": 2685780904,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 2,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level059",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "bomb-bash",
+      "seed": 2092067105,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level060",
+      "chapter": 6,
+      "theme": "tidecrystal-grotto",
+      "archetype": "grand-procession",
+      "seed": 2281762996,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level061",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "crusher-rhythm",
+      "seed": 15025998,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level062",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "timed-gauntlet",
+      "seed": 783662578,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level063",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-entry-join",
+      "seed": 2402964187,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level064",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "cross-routes",
+      "seed": 1434135515,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level065",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-exit-split",
+      "seed": 1895167535,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level066",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "steel-maze",
+      "seed": 651735253,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level067",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "flame-bypass",
+      "seed": 3960456467,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level068",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "contain-release",
+      "seed": 1710161230,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level069",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "twin-bridge",
+      "seed": 2394521583,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level070",
+      "chapter": 7,
+      "theme": "tidecrystal-grotto",
+      "archetype": "grand-procession",
+      "seed": 2611266789,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level071",
+      "chapter": 8,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-entry-join",
+      "seed": 3180223738,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level072",
+      "chapter": 8,
+      "theme": "tidecrystal-grotto",
+      "archetype": "cross-routes",
+      "seed": 2427674404,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level073",
+      "chapter": 8,
+      "theme": "tidecrystal-grotto",
+      "archetype": "timed-gauntlet",
+      "seed": 700591140,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level074",
+      "chapter": 8,
+      "theme": "tidecrystal-grotto",
+      "archetype": "dual-exit-split",
+      "seed": 4179064925,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level075",
+      "chapter": 8,
+      "theme": "tidecrystal-grotto",
+      "archetype": "grand-procession",
+      "seed": 3650267510,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level076",
+      "chapter": 8,
+      "theme": "starvault-palace",
+      "archetype": "contain-release",
+      "seed": 2106025695,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level077",
+      "chapter": 8,
+      "theme": "starvault-palace",
+      "archetype": "twin-bridge",
+      "seed": 206060922,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level078",
+      "chapter": 8,
+      "theme": "starvault-palace",
+      "archetype": "steel-maze",
+      "seed": 3661984910,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level079",
+      "chapter": 8,
+      "theme": "starvault-palace",
+      "archetype": "flame-bypass",
+      "seed": 768639564,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level080",
+      "chapter": 8,
+      "theme": "starvault-palace",
+      "archetype": "crusher-rhythm",
+      "seed": 239368927,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level081",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "cross-routes",
+      "seed": 779845718,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level082",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "timed-gauntlet",
+      "seed": 1831498536,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level083",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "dual-entry-join",
+      "seed": 865961185,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level084",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "dual-exit-split",
+      "seed": 1048611864,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level085",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "grand-procession",
+      "seed": 552206189,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level086",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "steel-maze",
+      "seed": 1702015339,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level087",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "contain-release",
+      "seed": 449255579,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level088",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "twin-bridge",
+      "seed": 2480525672,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level089",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "flame-bypass",
+      "seed": 2778060563,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level090",
+      "chapter": 9,
+      "theme": "starvault-palace",
+      "archetype": "crusher-rhythm",
+      "seed": 3579530934,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level091",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "contain-release",
+      "seed": 1071573790,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level092",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "steel-maze",
+      "seed": 463779470,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 1
+      }
+    },
+    {
+      "id": "level093",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "twin-bridge",
+      "seed": 1424227268,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level094",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "crusher-rhythm",
+      "seed": 2016162394,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 1,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level095",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "dual-entry-join",
+      "seed": 1255637280,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level096",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "dual-exit-split",
+      "seed": 280528341,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level097",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "cross-routes",
+      "seed": 2151041393,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level098",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "timed-gauntlet",
+      "seed": 4017810691,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 3,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level099",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "climb-float",
+      "seed": 1885412276,
+      "requiredSkillUsage": {
+        "climber": 31,
+        "floater": 31,
+        "bomber": 0,
+        "blocker": 0,
+        "builder": 0,
+        "basher": 0,
+        "miner": 0,
+        "digger": 0
+      }
+    },
+    {
+      "id": "level100",
+      "chapter": 10,
+      "theme": "starvault-palace",
+      "archetype": "grand-procession",
+      "seed": 2498542233,
+      "requiredSkillUsage": {
+        "climber": 0,
+        "floater": 0,
+        "bomber": 1,
+        "blocker": 0,
+        "builder": 4,
+        "basher": 1,
+        "miner": 0,
+        "digger": 0
+      }
+    }
+  ],
+  "corpusHash": "f99e3c93af5ccb9aa2db92011d42f1c97b042779c8a90a149faddd40d0500704"
+}

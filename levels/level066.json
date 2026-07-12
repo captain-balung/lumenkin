@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "level066",
+  "number": 66,
+  "title": "Cadence of Hazards: The Unyielding Filigree",
+  "chapter": {
+    "number": 7,
+    "title": "Cadence of Hazards"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 66,
+    "score": 66,
+    "tier": "virtuoso",
+    "tags": [
+      "chapter-7",
+      "steel-maze",
+      "digger",
+      "steel"
+    ]
+  },
+  "authoring": {
+    "archetype": "steel-maze",
+    "seed": 651735253,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 5
+  },
+  "world": {
+    "width": 2192,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 1
+  },
+  "population": {
+    "total": 26,
+    "releaseRate": {
+      "initial": 73,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 26,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 89,
+    "timeLimitSeconds": 354
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 1
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2192,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "steel-pillar-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 767,
+          "y": 370,
+          "w": 120,
+          "h": 230
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      },
+      {
+        "id": "soft-seam-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 887,
+          "y": 420,
+          "w": 190,
+          "h": 180
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "steel-pillar-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1077,
+          "y": 330,
+          "w": 120,
+          "h": 270
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      },
+      {
+        "id": "soft-diagonal-seam",
+        "op": "add",
+        "shape": {
+          "type": "polygon",
+          "points": [
+            [
+              1197,
+              420
+            ],
+            [
+              1417,
+              520
+            ],
+            [
+              1417,
+              600
+            ],
+            [
+              1197,
+              600
+            ]
+          ]
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "steel-under-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 80,
+          "y": 640,
+          "w": 2112,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "tidecrystal-reefstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2052,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Steel will not yield. Dig through the marked soft seam into the gallery beneath it."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 1
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 35,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "digger-gate-1",
+            "kind": "skill",
+            "skill": "digger",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

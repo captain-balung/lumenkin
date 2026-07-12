@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "level052",
+  "number": 52,
+  "title": "The Twin Processions: The Parting Waltz",
+  "chapter": {
+    "number": 6,
+    "title": "The Twin Processions"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 52,
+    "score": 52,
+    "tier": "artificer",
+    "tags": [
+      "chapter-6",
+      "dual-exit-split",
+      "multiple-exits",
+      "route-reading"
+    ]
+  },
+  "authoring": {
+    "archetype": "dual-exit-split",
+    "seed": 3748231421,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 5
+  },
+  "world": {
+    "width": 2096,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 1
+  },
+  "population": {
+    "total": 22,
+    "releaseRate": {
+      "initial": 64,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 1048,
+        "y": 310,
+        "direction": 1,
+        "count": 22,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 82,
+    "timeLimitSeconds": 342
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2096,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "central-dais",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 817,
+          "y": 390,
+          "w": 461,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "split-left-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 667,
+          "y": 480,
+          "w": 170,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "split-right-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1258,
+          "y": 480,
+          "w": 170,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 80,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    },
+    {
+      "id": "exit-b",
+      "x": 1944,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read the two natural descents; each gallery has its own illuminated gate."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 0,
+    "simultaneousFronts": 2,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 40,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-b",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

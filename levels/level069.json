@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "level069",
+  "number": 69,
+  "title": "Cadence of Hazards: Two Unfinished Verses",
+  "chapter": {
+    "number": 7,
+    "title": "Cadence of Hazards"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 69,
+    "score": 69,
+    "tier": "virtuoso",
+    "tags": [
+      "chapter-7",
+      "twin-bridge",
+      "builder",
+      "abyss",
+      "resource-planning"
+    ]
+  },
+  "authoring": {
+    "archetype": "twin-bridge",
+    "seed": 2394521583,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 7
+  },
+  "world": {
+    "width": 2112,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 26,
+    "releaseRate": {
+      "initial": 73,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 26,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 89,
+    "timeLimitSeconds": 354
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 4,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "ground-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 591,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "ground-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 783,
+          "y": 600,
+          "w": 589,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "ground-c",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1564,
+          "y": 600,
+          "w": 548,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1972,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "abyss-a",
+      "type": "abyss",
+      "x": 591,
+      "y": 600,
+      "w": 192,
+      "h": 120
+    },
+    {
+      "id": "abyss-b",
+      "type": "abyss",
+      "x": 1372,
+      "y": 600,
+      "w": 192,
+      "h": 120
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Budget two stairways for each gap and keep one leader building each span."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 4,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 4,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 35,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 4
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

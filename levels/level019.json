@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "level019",
+  "number": 19,
+  "title": "The Apprentice Routes: Updraft Minuet",
+  "chapter": {
+    "number": 2,
+    "title": "The Apprentice Routes"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 19,
+    "score": 19,
+    "tier": "apprentice",
+    "tags": [
+      "chapter-2",
+      "climb-float",
+      "climber",
+      "floater",
+      "fatal-fall"
+    ]
+  },
+  "authoring": {
+    "archetype": "climb-float",
+    "seed": 2118505004,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 4
+  },
+  "world": {
+    "width": 1632,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 16,
+    "releaseRate": {
+      "initial": 48,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 16,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 69,
+    "timeLimitSeconds": 284
+  },
+  "skills": {
+    "climber": 14,
+    "floater": 14,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1632,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "updraft-tower",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 685,
+          "y": 214,
+          "w": 150,
+          "h": 386
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "tower-crown",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 685,
+          "y": 194,
+          "w": 360,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1492,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Every rescued traveler must be prepared for both ascent and descent."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 12,
+      "floater": 12,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 24,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 30,
+    "expectedTimeSlackPercent": 60,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "climber-gate-1",
+            "kind": "skill",
+            "skill": "climber",
+            "count": 12
+          },
+          {
+            "stage": "floater-gate-1",
+            "kind": "skill",
+            "skill": "floater",
+            "count": 12
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

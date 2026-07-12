@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "level059",
+  "number": 59,
+  "title": "The Twin Processions: Rosecore Passage",
+  "chapter": {
+    "number": 6,
+    "title": "The Twin Processions"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 59,
+    "score": 59,
+    "tier": "artificer",
+    "tags": [
+      "chapter-6",
+      "bomb-bash",
+      "bomber",
+      "basher",
+      "skill-chain"
+    ]
+  },
+  "authoring": {
+    "archetype": "bomb-bash",
+    "seed": 2092067105,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 1
+  },
+  "world": {
+    "width": 2016,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 1
+  },
+  "population": {
+    "total": 24,
+    "releaseRate": {
+      "initial": 68,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 24,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 85,
+    "timeLimitSeconds": 342
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 2,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 2,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2016,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "rosecore",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 685,
+          "y": 420,
+          "w": 8,
+          "h": 180
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "rosecore-steel-footing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 655,
+          "y": 600,
+          "w": 72,
+          "h": 120
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      },
+      {
+        "id": "gallery-wall",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1075,
+          "y": 390,
+          "w": 238,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "steel-divider-crown",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1025,
+          "y": 360,
+          "w": 24,
+          "h": 64
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1876,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "The round chamber needs a burst; the long gallery needs a basher."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 1,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 1,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 2,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 40,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "bomber-gate-1",
+            "kind": "skill",
+            "skill": "bomber",
+            "count": 1
+          },
+          {
+            "stage": "basher-gate-1",
+            "kind": "skill",
+            "skill": "basher",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

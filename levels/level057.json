@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "level057",
+  "number": 57,
+  "title": "The Twin Processions: Updraft Minuet",
+  "chapter": {
+    "number": 6,
+    "title": "The Twin Processions"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 57,
+    "score": 57,
+    "tier": "artificer",
+    "tags": [
+      "chapter-6",
+      "climb-float",
+      "climber",
+      "floater",
+      "fatal-fall"
+    ]
+  },
+  "authoring": {
+    "archetype": "climb-float",
+    "seed": 1461440438,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 6
+  },
+  "world": {
+    "width": 2176,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 20,
+    "releaseRate": {
+      "initial": 60,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 20,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 79,
+    "timeLimitSeconds": 342
+  },
+  "skills": {
+    "climber": 17,
+    "floater": 17,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2176,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "updraft-tower",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 913,
+          "y": 206,
+          "w": 150,
+          "h": 394
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "tower-crown",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 913,
+          "y": 186,
+          "w": 360,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2036,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Every rescued traveler must be prepared for both ascent and descent."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 16,
+      "floater": 16,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 32,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 40,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "climber-gate-1",
+            "kind": "skill",
+            "skill": "climber",
+            "count": 16
+          },
+          {
+            "stage": "floater-gate-1",
+            "kind": "skill",
+            "skill": "floater",
+            "count": 16
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

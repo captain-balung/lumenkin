@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "level086",
+  "number": 86,
+  "title": "Gilded Precision: The Unyielding Filigree",
+  "chapter": {
+    "number": 9,
+    "title": "Gilded Precision"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 86,
+    "score": 86,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-9",
+      "steel-maze",
+      "digger",
+      "steel"
+    ]
+  },
+  "authoring": {
+    "archetype": "steel-maze",
+    "seed": 1702015339,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 3
+  },
+  "world": {
+    "width": 2384,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 30,
+    "releaseRate": {
+      "initial": 83,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 30,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 95,
+    "timeLimitSeconds": 388
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 1
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2384,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "steel-pillar-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 834,
+          "y": 370,
+          "w": 120,
+          "h": 230
+        },
+        "collision": "steel",
+        "material": "starvault-astral-steel"
+      },
+      {
+        "id": "soft-seam-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 954,
+          "y": 420,
+          "w": 190,
+          "h": 180
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "steel-pillar-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1144,
+          "y": 330,
+          "w": 120,
+          "h": 270
+        },
+        "collision": "steel",
+        "material": "starvault-astral-steel"
+      },
+      {
+        "id": "soft-diagonal-seam",
+        "op": "add",
+        "shape": {
+          "type": "polygon",
+          "points": [
+            [
+              1264,
+              420
+            ],
+            [
+              1484,
+              520
+            ],
+            [
+              1484,
+              600
+            ],
+            [
+              1264,
+              600
+            ]
+          ]
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "steel-under-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 80,
+          "y": 640,
+          "w": 2304,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2244,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Steel will not yield. Dig through the marked soft seam into the gallery beneath it."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 1
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 25,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "digger-gate-1",
+            "kind": "skill",
+            "skill": "digger",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

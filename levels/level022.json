@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "level022",
+  "number": 22,
+  "title": "Galleries of Peril: Thornlight Balcony",
+  "chapter": {
+    "number": 3,
+    "title": "Galleries of Peril"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 22,
+    "score": 22,
+    "tier": "wayfinder",
+    "tags": [
+      "chapter-3",
+      "spike-detour",
+      "climber",
+      "floater",
+      "builder",
+      "spikes"
+    ]
+  },
+  "authoring": {
+    "archetype": "spike-detour",
+    "seed": 1618588818,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 2
+  },
+  "world": {
+    "width": 1808,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 16,
+    "releaseRate": {
+      "initial": 49,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 16,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 70,
+    "timeLimitSeconds": 296
+  },
+  "skills": {
+    "climber": 13,
+    "floater": 13,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 2,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1808,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "detour-tower",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 687,
+          "y": 390,
+          "w": 90,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "high-detour",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 687,
+          "y": 370,
+          "w": 446,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1668,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "thorn-bed",
+      "type": "spikes",
+      "x": 777,
+      "y": 568,
+      "w": 276,
+      "h": 32
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "The safe route rises above the thorns, then returns through open air."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 12,
+      "floater": 12,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 1,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 25,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 55,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "climber-gate-1",
+            "kind": "skill",
+            "skill": "climber",
+            "count": 12
+          },
+          {
+            "stage": "floater-gate-1",
+            "kind": "skill",
+            "skill": "floater",
+            "count": 12
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

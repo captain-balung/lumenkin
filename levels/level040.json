@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "level040",
+  "number": 40,
+  "title": "The Clockwork Economy: A Meeting of Lanterns",
+  "chapter": {
+    "number": 4,
+    "title": "The Clockwork Economy"
+  },
+  "theme": "emberglass-foundry",
+  "difficulty": {
+    "rank": 40,
+    "score": 40,
+    "tier": "wayfinder",
+    "tags": [
+      "chapter-4",
+      "dual-entry-join",
+      "multiple-entrances",
+      "basher",
+      "synchronization"
+    ]
+  },
+  "authoring": {
+    "archetype": "dual-entry-join",
+    "seed": 1212327650,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 2,
+    "artVariant": 2
+  },
+  "world": {
+    "width": 1904,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 16,
+    "releaseRate": {
+      "initial": 50,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 300,
+        "direction": 1,
+        "count": 8,
+        "firstSpawnTick": 60
+      },
+      {
+        "id": "entry-b",
+        "x": 1744,
+        "y": 300,
+        "direction": -1,
+        "count": 8,
+        "firstSpawnTick": 90
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 71,
+    "timeLimitSeconds": 308
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 2,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "emberglass-cinderstone",
+      "emberglass-brass-steel",
+      "emberglass-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "central-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 514,
+          "y": 600,
+          "w": 875,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "left-balcony",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 32,
+          "y": 380,
+          "w": 533,
+          "h": 28
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "right-balcony",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1370,
+          "y": 380,
+          "w": 502,
+          "h": 28
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "left-safe-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 494,
+          "y": 480,
+          "w": 180,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "right-safe-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1229,
+          "y": 480,
+          "w": 180,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "meeting-soft-gate",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 852,
+          "y": 430,
+          "w": 20,
+          "h": 170
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 916,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "left-drop",
+      "type": "abyss",
+      "x": 0,
+      "y": 600,
+      "w": 514,
+      "h": 120
+    },
+    {
+      "id": "right-drop",
+      "type": "abyss",
+      "x": 1389,
+      "y": 600,
+      "w": 515,
+      "h": 120
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Prepare the central route before releasing both processions into it."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 1,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 2,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 50,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "synchronize-1",
+            "kind": "release-sync",
+            "count": 0
+          },
+          {
+            "stage": "basher-gate-1",
+            "kind": "skill",
+            "skill": "basher",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "entranceId": "entry-b",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "synchronize-2",
+            "kind": "release-sync",
+            "count": 0
+          },
+          {
+            "stage": "safe-window-2",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Lumenkin Raster Art Gallery</title>
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__veil"></div>
+    <div class="hero__content">
+      <p class="eyebrow">Lumenkin · 素材畫廊</p>
+      <h1>Lumenkin Raster Art Gallery</h1>
+      <p>鎏金植物鐘庭的 concept anchors、平滑角色動畫、機關、UI、四主題地形與特效總覽。</p>
+      <div class="summary" id="summary" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="素材篩選">
+      <label class="search">
+        <span>搜尋素材</span>
+        <input id="search" type="search" placeholder="名稱、分類、主題或用途" autocomplete="off">
+      </label>
+      <div class="filters" id="filters" role="group" aria-label="分類"></div>
+    </section>
+
+    <div class="result-line" id="result-line" aria-live="polite"></div>
+    <section class="gallery" id="gallery" aria-label="素材畫廊"></section>
+    <p class="empty" id="empty" hidden>沒有符合條件的素材。</p>
+  </main>
+
+  <footer>
+    <p>正式美術皆為 PNG raster；無 SVG、無 pixel art。點擊預覽可查看原尺寸。</p>
+  </footer>
+
+  <script src="src/generated/assets-manifest.js"></script>
+  <script src="preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "level005",
+  "number": 5,
+  "title": "First Lanterns: The Courteous Sentinel",
+  "chapter": {
+    "number": 1,
+    "title": "First Lanterns"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 5,
+    "score": 5,
+    "tier": "apprentice",
+    "tags": [
+      "chapter-1",
+      "blocker-turn",
+      "tutorial",
+      "blocker",
+      "crowd-control"
+    ]
+  },
+  "authoring": {
+    "archetype": "blocker-turn",
+    "seed": 3572371895,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 7
+  },
+  "world": {
+    "width": 1536,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 12,
+    "releaseRate": {
+      "initial": 39,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 280,
+        "y": 520,
+        "direction": -1,
+        "count": 12,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 62,
+    "timeLimitSeconds": 262
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 3,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 80,
+          "y": 600,
+          "w": 1456,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1396,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "open-left-edge",
+      "type": "abyss",
+      "x": 0,
+      "y": 600,
+      "w": 80,
+      "h": 120
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Place one sentinel before the crowd reaches the open edge."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 1,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 30,
+    "expectedTimeSlackPercent": 65,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "blocker-gate-1",
+            "kind": "skill",
+            "skill": "blocker",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

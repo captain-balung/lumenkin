@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "level025",
+  "number": 25,
+  "title": "Galleries of Peril: The Unyielding Filigree",
+  "chapter": {
+    "number": 3,
+    "title": "Galleries of Peril"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 25,
+    "score": 25,
+    "tier": "wayfinder",
+    "tags": [
+      "chapter-3",
+      "steel-maze",
+      "digger",
+      "steel"
+    ]
+  },
+  "authoring": {
+    "archetype": "steel-maze",
+    "seed": 2484508520,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 0
+  },
+  "world": {
+    "width": 1728,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 16,
+    "releaseRate": {
+      "initial": 49,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 16,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 70,
+    "timeLimitSeconds": 296
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 2
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1728,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "steel-pillar-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 604,
+          "y": 370,
+          "w": 120,
+          "h": 230
+        },
+        "collision": "steel",
+        "material": "moonroot-gilded-steel"
+      },
+      {
+        "id": "soft-seam-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 724,
+          "y": 420,
+          "w": 190,
+          "h": 180
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "steel-pillar-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 914,
+          "y": 330,
+          "w": 120,
+          "h": 270
+        },
+        "collision": "steel",
+        "material": "moonroot-gilded-steel"
+      },
+      {
+        "id": "soft-diagonal-seam",
+        "op": "add",
+        "shape": {
+          "type": "polygon",
+          "points": [
+            [
+              1034,
+              420
+            ],
+            [
+              1254,
+              520
+            ],
+            [
+              1254,
+              600
+            ],
+            [
+              1034,
+              600
+            ]
+          ]
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "steel-under-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 80,
+          "y": 640,
+          "w": 1648,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1588,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Steel will not yield. Dig through the marked soft seam into the gallery beneath it."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 1
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 55,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "digger-gate-1",
+            "kind": "skill",
+            "skill": "digger",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

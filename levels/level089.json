@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "level089",
+  "number": 89,
+  "title": "Gilded Precision: Under the Candelabrum",
+  "chapter": {
+    "number": 9,
+    "title": "Gilded Precision"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 89,
+    "score": 89,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-9",
+      "flame-bypass",
+      "digger",
+      "basher",
+      "flame"
+    ]
+  },
+  "authoring": {
+    "archetype": "flame-bypass",
+    "seed": 2778060563,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 3
+  },
+  "world": {
+    "width": 2304,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 30,
+    "releaseRate": {
+      "initial": 83,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 30,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 95,
+    "timeLimitSeconds": 388
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 1,
+    "miner": 0,
+    "digger": 1
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2304,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "burrow-mass",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 935,
+          "y": 430,
+          "w": 560,
+          "h": 170
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "flame-bypass-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 875,
+          "y": 640,
+          "w": 1429,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "flame-bypass-door",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1305,
+          "y": 640,
+          "w": 20,
+          "h": 60
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2164,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "gilded-flame",
+      "type": "flame",
+      "x": 1175,
+      "y": 510,
+      "w": 72,
+      "h": 90,
+      "periodTicks": 240,
+      "activeTicks": 150,
+      "phaseTicks": 36
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Pass beneath the flame: first descend, then cut horizontally."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 1,
+      "miner": 0,
+      "digger": 1
+    },
+    "intendedActions": 2,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 25,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "basher-gate-1",
+            "kind": "skill",
+            "skill": "basher",
+            "count": 1
+          },
+          {
+            "stage": "digger-gate-1",
+            "kind": "skill",
+            "skill": "digger",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

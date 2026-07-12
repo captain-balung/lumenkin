@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "level021",
+  "number": 21,
+  "title": "Galleries of Peril: Mirrorwater Span",
+  "chapter": {
+    "number": 3,
+    "title": "Galleries of Peril"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 21,
+    "score": 21,
+    "tier": "wayfinder",
+    "tags": [
+      "chapter-3",
+      "water-crossing",
+      "builder",
+      "water"
+    ]
+  },
+  "authoring": {
+    "archetype": "water-crossing",
+    "seed": 3104574841,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 1
+  },
+  "world": {
+    "width": 1728,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 1
+  },
+  "population": {
+    "total": 14,
+    "releaseRate": {
+      "initial": 45,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 14,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 67,
+    "timeLimitSeconds": 296
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 5,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "west-bank",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 673,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "east-bank",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 963,
+          "y": 600,
+          "w": 765,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "water-arrival",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 943,
+          "y": 520,
+          "w": 180,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1588,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "mirrorwater",
+      "type": "water",
+      "x": 673,
+      "y": 574,
+      "w": 290,
+      "h": 146
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Keep the bridge above the waterline and start before the brink."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 4,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 4,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 55,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 4
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

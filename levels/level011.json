@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "level011",
+  "number": 11,
+  "title": "The Apprentice Routes: Ivybound Wall",
+  "chapter": {
+    "number": 2,
+    "title": "The Apprentice Routes"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 11,
+    "score": 11,
+    "tier": "apprentice",
+    "tags": [
+      "chapter-2",
+      "climb-wall",
+      "climber",
+      "vertical-route"
+    ]
+  },
+  "authoring": {
+    "archetype": "climb-wall",
+    "seed": 803976612,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 4
+  },
+  "world": {
+    "width": 1632,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 12,
+    "releaseRate": {
+      "initial": 40,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 12,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 63,
+    "timeLimitSeconds": 284
+  },
+  "skills": {
+    "climber": 10,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1632,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "climbing-wall",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 718,
+          "y": 398,
+          "w": 88,
+          "h": 202
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "climber-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 806,
+          "y": 480,
+          "w": 391,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1492,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Grant climbing before each Lumenkin meets the tall wall."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 8,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 8,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 30,
+    "expectedTimeSlackPercent": 60,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "climber-gate-1",
+            "kind": "skill",
+            "skill": "climber",
+            "count": 8
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

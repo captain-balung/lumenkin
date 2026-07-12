@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "id": "level075",
+  "number": 75,
+  "title": "The Manyfold Paths: The Eightfold Crown",
+  "chapter": {
+    "number": 8,
+    "title": "The Manyfold Paths"
+  },
+  "theme": "tidecrystal-grotto",
+  "difficulty": {
+    "rank": 75,
+    "score": 75,
+    "tier": "virtuoso",
+    "tags": [
+      "chapter-8",
+      "grand-procession",
+      "bomber",
+      "builder",
+      "basher",
+      "multiple-entrances",
+      "synchronization",
+      "resource-planning"
+    ]
+  },
+  "authoring": {
+    "archetype": "grand-procession",
+    "seed": 3650267510,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 3,
+    "artVariant": 6
+  },
+  "world": {
+    "width": 2208,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 2
+  },
+  "population": {
+    "total": 26,
+    "releaseRate": {
+      "initial": 74,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 110,
+        "y": 520,
+        "direction": 1,
+        "count": 9,
+        "firstSpawnTick": 60
+      },
+      {
+        "id": "entry-b",
+        "x": 187,
+        "y": 520,
+        "direction": 1,
+        "count": 9,
+        "firstSpawnTick": 180
+      },
+      {
+        "id": "entry-c",
+        "x": 1286,
+        "y": 520,
+        "direction": 1,
+        "count": 8,
+        "firstSpawnTick": 300
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 90,
+    "timeLimitSeconds": 366
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 1,
+    "blocker": 0,
+    "builder": 4,
+    "basher": 1,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "tidecrystal-reefstone",
+      "tidecrystal-pearl-steel",
+      "tidecrystal-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "final-ground-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 662,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "final-ground-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 822,
+          "y": 600,
+          "w": 679,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "final-ground-c",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1661,
+          "y": 600,
+          "w": 547,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "final-soft-vault",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 397,
+          "y": 390,
+          "w": 8,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "final-vault-footing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 367,
+          "y": 600,
+          "w": 72,
+          "h": 120
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      },
+      {
+        "id": "final-gallery-wall",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1126,
+          "y": 390,
+          "w": 20,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "tidecrystal-reefstone"
+      },
+      {
+        "id": "final-steel-crown",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1102,
+          "y": 360,
+          "w": 104,
+          "h": 24
+        },
+        "collision": "steel",
+        "material": "tidecrystal-pearl-steel"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2058,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "final-abyss-a",
+      "type": "abyss",
+      "x": 662,
+      "y": 600,
+      "w": 160,
+      "h": 120
+    },
+    {
+      "id": "final-lava",
+      "type": "lava",
+      "x": 1501,
+      "y": 600,
+      "w": 160,
+      "h": 120
+    },
+    {
+      "id": "final-crusher",
+      "type": "crusher",
+      "x": 1810,
+      "y": 390,
+      "w": 86,
+      "h": 150,
+      "periodTicks": 240,
+      "activeTicks": 85,
+      "phaseTicks": 66
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Solve the three approaches in order: bridges, the sealed seam, then the long gallery."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 1,
+      "blocker": 0,
+      "builder": 4,
+      "basher": 1,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 6,
+    "simultaneousFronts": 3,
+    "minimumTimingWindowTicks": 10,
+    "expectedTimeSlackPercent": 30,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "synchronize-1",
+            "kind": "release-sync",
+            "count": 0
+          },
+          {
+            "stage": "bomber-gate-1",
+            "kind": "skill",
+            "skill": "bomber",
+            "count": 1
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 2
+          },
+          {
+            "stage": "basher-gate-1",
+            "kind": "skill",
+            "skill": "basher",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "entranceId": "entry-b",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "synchronize-2",
+            "kind": "release-sync",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-2",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-2",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "entranceId": "entry-c",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "synchronize-3",
+            "kind": "release-sync",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-3",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-3",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

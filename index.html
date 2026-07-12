@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#07131c">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Lumenkin: The Gilded Passage 是一款原創、華麗繪本風的群體引導解謎遊戲。">
+    <title>Lumenkin: The Gilded Passage</title>
+    <link rel="icon" href="assets/menu/title-lockup.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+
+    <script defer src="src/generated/assets-manifest.js"></script>
+    <script defer src="src/generated/levels-data.js"></script>
+    <script defer src="src/core/namespace.js"></script>
+    <script defer src="src/core/constants.js"></script>
+    <script defer src="src/core/stable-hash.js"></script>
+    <script defer src="src/data/level-repository.js"></script>
+    <script defer src="src/simulation/terrain-mask.js"></script>
+    <script defer src="src/simulation/terrain-rasterizer.js"></script>
+    <script defer src="src/simulation/snapshot-codec.js"></script>
+    <script defer src="src/simulation/skills.js"></script>
+    <script defer src="src/simulation/hazards.js"></script>
+    <script defer src="src/simulation/engine.js"></script>
+    <script defer src="src/infrastructure/storage.js"></script>
+    <script defer src="src/presentation/audio.js"></script>
+    <script defer src="src/presentation/renderer.js"></script>
+    <script defer src="src/ui/view.js"></script>
+    <script defer src="src/ui/input.js"></script>
+    <script defer src="src/bootstrap.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要內容</a>
+    <main id="main-content" class="app-shell" tabindex="-1">
+      <section id="menu-screen" class="screen menu-screen is-active" data-screen="menu" aria-labelledby="game-title">
+        <div class="menu-atmosphere" aria-hidden="true"></div>
+        <div class="menu-lockup">
+          <p class="eyebrow">A STORYBOOK PUZZLE EXPEDITION</p>
+          <h1 id="game-title"><span>LUMENKIN</span><small>The Gilded Passage</small></h1>
+          <p class="menu-subtitle">引領微光旅團，穿越鎏金秘徑</p>
+          <nav class="menu-actions" aria-label="主選單">
+            <button id="continue-button" class="ornate-button primary" type="button" data-action="continue" disabled>繼續旅程</button>
+            <button class="ornate-button" type="button" data-open-screen="levels">選擇關卡</button>
+            <button class="ornate-button" type="button" data-open-screen="settings">旅程設定</button>
+            <button class="ornate-button" type="button" data-open-dialog="help-dialog">遊戲指引</button>
+          </nav>
+        </div>
+        <footer class="menu-footer"><span>原創華麗 raster 美術 · 100 個解謎關卡</span><a href="preview.html">素材畫廊</a></footer>
+      </section>
+
+      <section id="levels-screen" class="screen secondary-screen" data-screen="levels" aria-labelledby="levels-title" hidden>
+        <div class="secondary-backdrop" aria-hidden="true"></div>
+        <div class="glass-panel level-select-panel">
+          <header class="panel-heading">
+            <p class="eyebrow">THE ONE HUNDRED PASSAGES</p>
+            <h2 id="levels-title">選擇秘徑</h2>
+            <p id="progress-summary">已完成 0 / 100</p>
+          </header>
+          <div class="chapter-tabs" id="chapter-tabs" role="tablist" aria-label="章節"></div>
+          <div id="level-grid" class="level-grid" aria-live="polite"></div>
+          <div class="panel-actions"><button class="text-button" type="button" data-open-screen="menu">返回主選單</button></div>
+        </div>
+      </section>
+
+      <section id="settings-screen" class="screen secondary-screen" data-screen="settings" aria-labelledby="settings-title" hidden>
+        <div class="secondary-backdrop" aria-hidden="true"></div>
+        <div class="glass-panel compact-panel">
+          <header class="panel-heading"><p class="eyebrow">TRAVEL INSTRUMENTS</p><h2 id="settings-title">旅程設定</h2></header>
+          <form id="settings-form" class="settings-list">
+            <label><span>音效音量 <output id="volume-output">70%</output></span><input id="volume-setting" type="range" min="0" max="100" value="70"></label>
+            <label class="toggle-row"><span><strong>減少動態效果</strong><small>縮短轉場、光暈與粒子動畫</small></span><input id="motion-setting" type="checkbox"></label>
+            <label class="toggle-row"><span><strong>邊緣捲動</strong><small>游標靠近畫面邊緣時移動視野</small></span><input id="edge-scroll-setting" type="checkbox" checked></label>
+            <label class="toggle-row"><span><strong>失焦時暫停</strong><small>切換視窗時自動暫停模擬</small></span><input id="auto-pause-setting" type="checkbox" checked></label>
+            <div class="panel-actions"><button class="text-button" type="button" data-open-screen="menu">取消</button><button class="ornate-button primary" type="submit">保存設定</button></div>
+          </form>
+        </div>
+      </section>
+
+      <section id="game-screen" class="screen game-screen" data-screen="game" aria-label="微光旅團遊戲關卡" hidden>
+        <header class="hud-top">
+          <button id="pause-button" class="round-control" type="button" aria-label="暫停">Ⅱ</button>
+          <div class="level-identity"><span id="level-number">001</span><div><small id="chapter-name">第一章</small><strong id="level-title">甦醒的門扉</strong></div></div>
+          <div class="hud-stat"><small>已釋出</small><strong><span id="released-value">0</span>/<span id="total-value">10</span></strong></div>
+          <div class="hud-stat rescued"><small>已救出</small><strong><span id="rescued-value">0</span>/<span id="required-value">7</span></strong></div>
+          <div class="hud-stat"><small>剩餘時間</small><strong id="time-value">03:00</strong></div>
+          <div class="rescue-meter" aria-label="救援進度"><i id="rescue-progress"></i></div>
+        </header>
+
+        <div id="game-viewport" class="game-viewport">
+          <canvas id="game-canvas" width="1440" height="810" role="application" tabindex="0" aria-describedby="game-description" aria-label="可捲動的解謎關卡；先選技能，再選擇微光旅人。"></canvas>
+          <p id="game-description" class="sr-only" aria-live="polite">關卡準備中。</p>
+          <div class="camera-controls" aria-label="視野控制">
+            <button type="button" data-camera="left" aria-label="視野向左">‹</button>
+            <button type="button" data-camera="right" aria-label="視野向右">›</button>
+            <button type="button" data-camera="home" aria-label="回到入口">⌂</button>
+          </div>
+          <div class="minimap-shell" aria-label="關卡縮圖"><canvas id="minimap-canvas" width="260" height="70" role="img" aria-label="顯示入口、出口、地形與旅團位置。"></canvas></div>
+          <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+        </div>
+
+        <footer class="command-deck">
+          <div class="release-control" aria-label="釋放速率">
+            <button id="release-down" type="button" aria-label="降低釋放速率">−</button>
+            <div><small>釋放速率</small><strong id="release-rate-value">50</strong><div class="rate-gauge"><i id="release-rate-progress"></i></div></div>
+            <button id="release-up" type="button" aria-label="提高釋放速率">＋</button>
+          </div>
+          <div id="skill-toolbar" class="skill-toolbar" role="toolbar" aria-label="技能工具列">
+            <button type="button" data-skill="climber" style="--skill-index:0"><span class="skill-icon"></span><strong>攀爬</strong><b data-skill-count="climber">0</b><kbd>1</kbd></button>
+            <button type="button" data-skill="floater" style="--skill-index:1"><span class="skill-icon"></span><strong>飄降</strong><b data-skill-count="floater">0</b><kbd>2</kbd></button>
+            <button type="button" data-skill="bomber" style="--skill-index:2"><span class="skill-icon"></span><strong>星爆</strong><b data-skill-count="bomber">0</b><kbd>3</kbd></button>
+            <button type="button" data-skill="blocker" style="--skill-index:3"><span class="skill-icon"></span><strong>守望</strong><b data-skill-count="blocker">0</b><kbd>4</kbd></button>
+            <button type="button" data-skill="builder" style="--skill-index:4"><span class="skill-icon"></span><strong>架橋</strong><b data-skill-count="builder">0</b><kbd>5</kbd></button>
+            <button type="button" data-skill="basher" style="--skill-index:5"><span class="skill-icon"></span><strong>橫鑿</strong><b data-skill-count="basher">0</b><kbd>6</kbd></button>
+            <button type="button" data-skill="miner" style="--skill-index:6"><span class="skill-icon"></span><strong>斜掘</strong><b data-skill-count="miner">0</b><kbd>7</kbd></button>
+            <button type="button" data-skill="digger" style="--skill-index:7"><span class="skill-icon"></span><strong>豎挖</strong><b data-skill-count="digger">0</b><kbd>8</kbd></button>
+          </div>
+          <button id="nuke-button" class="nuke-button" type="button"><span aria-hidden="true">✹</span><strong>全員星爆</strong><small>需再次確認</small></button>
+        </footer>
+      </section>
+
+      <section id="loading-overlay" class="loading-overlay" hidden aria-live="assertive"><div class="loading-seed" aria-hidden="true"></div><p class="eyebrow">OPENING THE PASSAGE</p><h2>正在點亮秘徑</h2><p id="loading-detail">喚醒微光旅團與古老機關……</p></section>
+    </main>
+
+    <dialog id="help-dialog" class="game-dialog" aria-labelledby="help-title">
+      <form method="dialog"><button class="dialog-close" value="cancel" aria-label="關閉指引">×</button></form>
+      <header><p class="eyebrow">FIELD GUIDE</p><h2 id="help-title">引路人手冊</h2></header>
+      <div class="help-grid">
+        <article><strong>1</strong><h3>觀察</h3><p>微光旅人會自動前進；先閱讀地形、陷阱、入口與出口。</p></article>
+        <article><strong>2</strong><h3>指派</h3><p>選擇限量技能，再點擊合適的旅人。數字鍵 1–8 可快速選技。</p></article>
+        <article><strong>3</strong><h3>引導</h3><p>改變地形、控制隊伍與釋放節奏，在時限內救出達標人數。</p></article>
+        <article><strong>4</strong><h3>續行</h3><p>通關會保存最佳紀錄並解鎖下一條秘徑；暫停時可保存本局。</p></article>
+      </div>
+    </dialog>
+
+    <dialog id="pause-dialog" class="game-dialog compact-dialog" aria-labelledby="pause-title">
+      <header><p class="eyebrow">THE PROCESSION WAITS</p><h2 id="pause-title">旅程暫停</h2></header>
+      <div class="dialog-menu"><button class="ornate-button primary" type="button" data-action="resume">繼續</button><button class="ornate-button" type="button" data-action="restart">重新開始</button><button class="ornate-button" type="button" data-action="save-run">保存本局</button><button class="ornate-button" type="button" data-action="return-levels">返回選關</button></div>
+    </dialog>
+
+    <dialog id="confirm-nuke-dialog" class="game-dialog compact-dialog" aria-labelledby="nuke-title">
+      <header><p class="eyebrow">LAST RESORT</p><h2 id="nuke-title">啟動全員星爆？</h2><p>所有尚在秘徑中的旅人會依序倒數。此操作無法撤回。</p></header>
+      <div class="panel-actions"><button class="text-button" type="button" data-action="cancel-nuke">取消</button><button class="danger-button" type="button" data-action="confirm-nuke">確認啟動</button></div>
+    </dialog>
+
+    <dialog id="result-dialog" class="game-dialog result-dialog" aria-labelledby="result-title">
+      <div id="result-art" class="result-art" aria-hidden="true"></div>
+      <header><p id="result-kicker" class="eyebrow">THE PASSAGE SHINES</p><h2 id="result-title">秘徑完成</h2><p id="result-summary"></p></header>
+      <div id="result-stats" class="result-stats"></div>
+      <div class="panel-actions"><button class="text-button" type="button" data-action="return-levels">選擇關卡</button><button class="ornate-button" type="button" data-action="retry">再次挑戰</button><button id="next-level-button" class="ornate-button primary" type="button" data-action="next-level">前往下一關</button></div>
+    </dialog>
+
+    <noscript><div class="noscript-message">本遊戲需要啟用 JavaScript 才能執行。</div></noscript>
+  </body>
+</html>

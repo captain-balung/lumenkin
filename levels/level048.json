@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "level048",
+  "number": 48,
+  "title": "Transforming Halls: The Brass Heartbeat",
+  "chapter": {
+    "number": 5,
+    "title": "Transforming Halls"
+  },
+  "theme": "emberglass-foundry",
+  "difficulty": {
+    "rank": 48,
+    "score": 48,
+    "tier": "artificer",
+    "tags": [
+      "chapter-5",
+      "crusher-rhythm",
+      "builder",
+      "crusher",
+      "timing"
+    ]
+  },
+  "authoring": {
+    "archetype": "crusher-rhythm",
+    "seed": 4226503043,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 2,
+    "artVariant": 3
+  },
+  "world": {
+    "width": 2160,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 20,
+    "releaseRate": {
+      "initial": 59,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 20,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 78,
+    "timeLimitSeconds": 330
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 2,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "emberglass-cinderstone",
+      "emberglass-brass-steel",
+      "emberglass-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2160,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "crusher-overpass",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1064,
+          "y": 552,
+          "w": 146,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      },
+      {
+        "id": "waiting-alcove",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 776,
+          "y": 500,
+          "w": 180,
+          "h": 28
+        },
+        "collision": "destructible",
+        "material": "emberglass-cinderstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2020,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "heart-crusher",
+      "type": "crusher",
+      "x": 1036,
+      "y": 570,
+      "w": 96,
+      "h": 30,
+      "periodTicks": 300,
+      "activeTicks": 105,
+      "phaseTicks": 75
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read the crusher's beat or build a high stair across its striking line."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 1,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 1,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 45,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 1
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

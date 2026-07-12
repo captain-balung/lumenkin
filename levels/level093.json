@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "level093",
+  "number": 93,
+  "title": "Crown of the Passage: Two Unfinished Verses",
+  "chapter": {
+    "number": 10,
+    "title": "Crown of the Passage"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 93,
+    "score": 93,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-10",
+      "twin-bridge",
+      "builder",
+      "abyss",
+      "resource-planning"
+    ]
+  },
+  "authoring": {
+    "archetype": "twin-bridge",
+    "seed": 1424227268,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 4
+  },
+  "world": {
+    "width": 2560,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 32,
+    "releaseRate": {
+      "initial": 88,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 32,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 95,
+    "timeLimitSeconds": 410
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 4,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "ground-a",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 716,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "ground-b",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 890,
+          "y": 600,
+          "w": 774,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "ground-c",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1838,
+          "y": 600,
+          "w": 722,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2420,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "abyss-a",
+      "type": "abyss",
+      "x": 716,
+      "y": 600,
+      "w": 174,
+      "h": 120
+    },
+    {
+      "id": "abyss-b",
+      "type": "abyss",
+      "x": 1664,
+      "y": 600,
+      "w": 174,
+      "h": 120
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Budget two stairways for each gap and keep one leader building each span."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 4,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 4,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 20,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 4
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "level002",
+  "number": 2,
+  "title": "First Lanterns: Velvet Descent",
+  "chapter": {
+    "number": 1,
+    "title": "First Lanterns"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 2,
+    "score": 2,
+    "tier": "apprentice",
+    "tags": [
+      "chapter-1",
+      "safe-drop",
+      "tutorial",
+      "falling",
+      "release-rate"
+    ]
+  },
+  "authoring": {
+    "archetype": "safe-drop",
+    "seed": 4123675877,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 5
+  },
+  "world": {
+    "width": 1616,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 1
+  },
+  "population": {
+    "total": 12,
+    "releaseRate": {
+      "initial": 39,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 100,
+        "y": 400,
+        "direction": 1,
+        "count": 12,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 62,
+    "timeLimitSeconds": 272
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1616,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "arrival-balcony",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 32,
+          "y": 480,
+          "w": 470,
+          "h": 28
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1476,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "This short drop is safe; watch how the procession turns at edges."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 0,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 30,
+    "expectedTimeSlackPercent": 65,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

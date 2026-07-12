@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "level084",
+  "number": 84,
+  "title": "Gilded Precision: The Parting Waltz",
+  "chapter": {
+    "number": 9,
+    "title": "Gilded Precision"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 84,
+    "score": 84,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-9",
+      "dual-exit-split",
+      "multiple-exits",
+      "route-reading"
+    ]
+  },
+  "authoring": {
+    "archetype": "dual-exit-split",
+    "seed": 1048611864,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 0
+  },
+  "world": {
+    "width": 2544,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 26,
+    "releaseRate": {
+      "initial": 75,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 1272,
+        "y": 310,
+        "direction": 1,
+        "count": 26,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 91,
+    "timeLimitSeconds": 388
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2544,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "central-dais",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 992,
+          "y": 390,
+          "w": 559,
+          "h": 210
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "split-left-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 842,
+          "y": 480,
+          "w": 170,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "split-right-landing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1531,
+          "y": 480,
+          "w": 170,
+          "h": 24
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 80,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    },
+    {
+      "id": "exit-b",
+      "x": 2392,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read the two natural descents; each gallery has its own illuminated gate."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 0,
+    "simultaneousFronts": 2,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 25,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-b",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

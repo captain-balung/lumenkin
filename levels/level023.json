@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "level023",
+  "number": 23,
+  "title": "Galleries of Peril: Under the Candelabrum",
+  "chapter": {
+    "number": 3,
+    "title": "Galleries of Peril"
+  },
+  "theme": "moonroot-garden",
+  "difficulty": {
+    "rank": 23,
+    "score": 23,
+    "tier": "wayfinder",
+    "tags": [
+      "chapter-3",
+      "flame-bypass",
+      "digger",
+      "basher",
+      "flame"
+    ]
+  },
+  "authoring": {
+    "archetype": "flame-bypass",
+    "seed": 1657866219,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 1,
+    "artVariant": 3
+  },
+  "world": {
+    "width": 1888,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 3
+  },
+  "population": {
+    "total": 18,
+    "releaseRate": {
+      "initial": 53,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 18,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 73,
+    "timeLimitSeconds": 296
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 0,
+    "blocker": 0,
+    "builder": 0,
+    "basher": 2,
+    "miner": 0,
+    "digger": 2
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "moonroot-soil",
+      "moonroot-gilded-steel",
+      "moonroot-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 1888,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "burrow-mass",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 722,
+          "y": 430,
+          "w": 560,
+          "h": 170
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "flame-bypass-gallery",
+        "op": "subtract",
+        "shape": {
+          "type": "rect",
+          "x": 662,
+          "y": 640,
+          "w": 1226,
+          "h": 60
+        },
+        "collision": "empty",
+        "material": "moonroot-soil"
+      },
+      {
+        "id": "flame-bypass-door",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1092,
+          "y": 640,
+          "w": 20,
+          "h": 60
+        },
+        "collision": "destructible",
+        "material": "moonroot-soil"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 1748,
+      "y": 636,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "gilded-flame",
+      "type": "flame",
+      "x": 962,
+      "y": 510,
+      "w": 72,
+      "h": 90,
+      "periodTicks": 240,
+      "activeTicks": 150,
+      "phaseTicks": 36
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 1,
+      "text": "Pass beneath the flame: first descend, then cut horizontally."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 0,
+      "blocker": 0,
+      "builder": 0,
+      "basher": 1,
+      "miner": 0,
+      "digger": 1
+    },
+    "intendedActions": 2,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 18,
+    "expectedTimeSlackPercent": 55,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "basher-gate-1",
+            "kind": "skill",
+            "skill": "basher",
+            "count": 1
+          },
+          {
+            "stage": "digger-gate-1",
+            "kind": "skill",
+            "skill": "digger",
+            "count": 1
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}

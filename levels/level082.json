@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "level082",
+  "number": 82,
+  "title": "Gilded Precision: Clockcourt Gauntlet",
+  "chapter": {
+    "number": 9,
+    "title": "Gilded Precision"
+  },
+  "theme": "starvault-palace",
+  "difficulty": {
+    "rank": 82,
+    "score": 82,
+    "tier": "grandmaster",
+    "tags": [
+      "chapter-9",
+      "timed-gauntlet",
+      "crusher",
+      "flame",
+      "trap",
+      "timing",
+      "release-rate"
+    ]
+  },
+  "authoring": {
+    "archetype": "timed-gauntlet",
+    "seed": 1831498536,
+    "generatorVersion": "1.0.0",
+    "blueprintRevision": 4,
+    "artVariant": 0
+  },
+  "world": {
+    "width": 2384,
+    "height": 720,
+    "killY": 760,
+    "cameraStart": {
+      "x": 0,
+      "y": 0
+    },
+    "backdropLayer": 0
+  },
+  "population": {
+    "total": 28,
+    "releaseRate": {
+      "initial": 79,
+      "min": 1,
+      "max": 99
+    },
+    "entrances": [
+      {
+        "id": "entry-a",
+        "x": 120,
+        "y": 520,
+        "direction": 1,
+        "count": 28,
+        "firstSpawnTick": 60
+      }
+    ]
+  },
+  "objective": {
+    "rescuePercent": 94,
+    "timeLimitSeconds": 388
+  },
+  "skills": {
+    "climber": 0,
+    "floater": 0,
+    "bomber": 1,
+    "blocker": 0,
+    "builder": 3,
+    "basher": 0,
+    "miner": 0,
+    "digger": 0
+  },
+  "terrain": {
+    "maskResolution": 1,
+    "materials": [
+      "starvault-cloudstone",
+      "starvault-astral-steel",
+      "starvault-bridge-brick"
+    ],
+    "operations": [
+      {
+        "id": "main-ground",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 0,
+          "y": 600,
+          "w": 2384,
+          "h": 120
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "gauntlet-overpass-crusher",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 790,
+          "y": 552,
+          "w": 136,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "gauntlet-overpass-flame",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1267,
+          "y": 552,
+          "w": 120,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "gauntlet-overpass-trap",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1744,
+          "y": 552,
+          "w": 146,
+          "h": 18
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "gauntlet-soft-gate",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1109,
+          "y": 430,
+          "w": 3,
+          "h": 170
+        },
+        "collision": "destructible",
+        "material": "starvault-cloudstone"
+      },
+      {
+        "id": "gauntlet-steel-footing",
+        "op": "add",
+        "shape": {
+          "type": "rect",
+          "x": 1079,
+          "y": 600,
+          "w": 72,
+          "h": 120
+        },
+        "collision": "steel",
+        "material": "starvault-astral-steel"
+      }
+    ]
+  },
+  "exits": [
+    {
+      "id": "exit-a",
+      "x": 2244,
+      "y": 536,
+      "w": 72,
+      "h": 64
+    }
+  ],
+  "hazards": [
+    {
+      "id": "gauntlet-crusher",
+      "type": "crusher",
+      "x": 762,
+      "y": 570,
+      "w": 86,
+      "h": 30,
+      "periodTicks": 270,
+      "activeTicks": 90,
+      "phaseTicks": 0
+    },
+    {
+      "id": "gauntlet-flame",
+      "type": "flame",
+      "x": 1239,
+      "y": 570,
+      "w": 70,
+      "h": 30,
+      "periodTicks": 210,
+      "activeTicks": 105,
+      "phaseTicks": 45
+    },
+    {
+      "id": "gauntlet-trap",
+      "type": "trap",
+      "x": 1716,
+      "y": 570,
+      "w": 96,
+      "h": 30,
+      "periodTicks": 180,
+      "activeTicks": 70,
+      "phaseTicks": 20
+    }
+  ],
+  "hints": [
+    {
+      "afterFailures": 2,
+      "text": "Read all three rhythms before committing the crowd to the gauntlet."
+    }
+  ],
+  "validation": {
+    "requiredSkillUsage": {
+      "climber": 0,
+      "floater": 0,
+      "bomber": 1,
+      "blocker": 0,
+      "builder": 3,
+      "basher": 0,
+      "miner": 0,
+      "digger": 0
+    },
+    "intendedActions": 4,
+    "simultaneousFronts": 1,
+    "minimumTimingWindowTicks": 6,
+    "expectedTimeSlackPercent": 25,
+    "routes": [
+      {
+        "entranceId": "entry-a",
+        "exitId": "exit-a",
+        "steps": [
+          {
+            "stage": "approach",
+            "kind": "walk",
+            "count": 0
+          },
+          {
+            "stage": "bomber-gate-1",
+            "kind": "skill",
+            "skill": "bomber",
+            "count": 1
+          },
+          {
+            "stage": "builder-gate-1",
+            "kind": "skill",
+            "skill": "builder",
+            "count": 3
+          },
+          {
+            "stage": "safe-window-1",
+            "kind": "timing",
+            "count": 0
+          },
+          {
+            "stage": "final-walk",
+            "kind": "walk",
+            "count": 0
+          }
+        ]
+      }
+    ]
+  }
+}
